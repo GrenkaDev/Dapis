@@ -1,3 +1,7 @@
 # Dapis
 Just a little russian game
-А, ну и уровни находятся где-то в appdata
+
+Особенности (v1.0):
+* Минимальный редактор с возможностью экспорта и импорта уровней
+
+Созданные уровни находятся тут: users/admin/AppData/Roaming/DapisLevels/
